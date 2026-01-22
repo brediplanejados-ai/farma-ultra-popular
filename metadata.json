@@ -1,0 +1,8 @@
+{
+  "name": "Farma Ultra Popular",
+  "description": "A complete pharmacy e-commerce application with product listings, category filtering, cart management, and a pharmacist chat powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
